@@ -1,11 +1,2 @@
 {
-  "version": "v0.0.1",
-  "notes": "Initial release with VK Video downloading support.",
-  "pub_date": "2026-06-04T14:00:00Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSFZPQkhIZVd5THZPT2d0ZVlDbVUwNGdEYkVUUGlaM3lpTWtKQ3UyRUs4c0o5TkJEM0M4Ukx6V3dHN3V2azhiaXZ6WXcwOXBuY0RaaUNmbFcrM0JBZ0pyUnhrOEhyaFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgwNTgxNjcyCWZpbGU6R29kQ29udmVydGVyXzAuMC4xX3g2NC1zZXR1cC5leGUKOUlSUGJUK0prZFRFaFVCQ2c4eStRbVhYMXJJZWc0aHZ1NzlEYUtETERHZkIzTnhmWHRkVFNNS0FzdTZPZXZUUFhZMWhPdVlFUnA2bGRXMVlValB5Q3c9PQo=",
-      "url": "https://github.com/AZlNKO/GodConverter-Releases/releases/download/v0.0.1/GodConverter_0.0.1_x64-setup.exe"
-    }
-  }
 }
