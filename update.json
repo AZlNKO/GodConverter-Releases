@@ -1,0 +1,11 @@
+{
+  "version": "v0.0.1",
+  "notes": "Initial release",
+  "pub_date": "2024-06-04T00:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "тут_буде_підпис",
+      "url": "https://github.com/AZINKO/GodConverter-Releases/releases/download/v0.0.1/GodConverter_0.0.1_x64-setup.exe.zip"
+    }
+  }
+}
